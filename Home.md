@@ -12,7 +12,7 @@ La licencia permite que el usuario pueda crear informes de forma gratuita, es de
 
 # Instalación
 
-| Sistema | Enlace                                           |
-| ------- | ------------------------------------------------ |
-| Windows | [Instalación en Windows](Instalacion-windows.md) |
-| Ubuntu  | [Instalación en Ubuntu](Instalacion-ubuntu.md)   |
+| Sistema | Enlace                                        |
+| ------- | --------------------------------------------- |
+| Windows | [Instalación en Windows](Instalacion-windows) |
+| Ubuntu  | [Instalación en Ubuntu](Instalacion-ubuntu)   |
