@@ -119,10 +119,10 @@ En los siguientes enlaces podrás visualizar las secciones.
         <tbody><tr>
             <td style="font-size:14px; vertical-align: center; background-color: #E0C9D2; background-repeat:no-repeat; background-size:100%; padding:1.5em 1.1em 1.5em 1.1em; border-radius: 16px 16px 0 0">
                 <div style="padding: 15px 10px 8px 10px; color:#fff; background: linear-gradient(45deg, #740b2f, #ad1448, #8b0d38); border-radius:6px">
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-weight: 300; font-style:italic">SEACINFORME-UBUNTU-003</p>
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 20px; font-weight: bold">Crear un informe de la ejecución de un requerimiento, con estructura HTML para enviar por correo electrónic</p>
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-style: italic"><img src="https://img.icons8.com/?size=100&id=39007&format=png&color=ffffff" width="14px" alt="calendar-plus"> 24/07/2026 - 24/07/2026</p>
-                    <div style="margin-left: 10px; margin-top: 5px"><p style="color: #000000; border-radius:4px; width:200px; text-align:center; font-size:12px; font-weight:600; padding:5px; background: #FD7E14"><b>En progreso</b></p>
+                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-weight: 300; font-style:italic">SEACINFORME-UBUNTU-001</p>
+                    <p style="font-size: 14px;margin: 4.8px; font-size: 20px; font-weight: bold">Crear un informe de la ejecución de un requerimiento, con estructura HTML para enviar por correo electrónico</p>
+                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-style: italic"><img src="https://img.icons8.com/?size=100&id=39007&format=png&color=ffffff" width="14px" alt="calendar-plus"> 30/07/2026 - 30/07/2026</p>
+                    <div style="margin-left: 10px; margin-top: 5px"><p style="color: #ffffff; border-radius:4px; width:200px; text-align:center; font-size:12px; font-weight:600; padding:5px; background: #327900"><b>Aprobado con incidentes y consideraciones</b></p>
                     </div>
                 </div>
                 <div style="margin-top: 20px; background-color: #fff; border-radius:6px">
@@ -137,7 +137,7 @@ En los siguientes enlaces podrás visualizar las secciones.
                             </li>
                             <ul>
                                 <li style="color: #ed1e79;margin-bottom:10px">
-                                    <span style="color :#2d1540; font-size:14px">Segúndo nivel de la lista, ingresa <a href="https://github.com/Giulianovfz" target="_blank">Perfil de Github</a></span>
+                                    <span style="color :#2d1540; font-size:14px">Segundo nivel de la lista, ingresa <a href="https://github.com/Giulianovfz" target="_blank">Perfil de Github</a></span>
                                 </li>
                                 <li style="color: #ed1e79;margin-bottom:10px">
                                     <span style="color :#2d1540; font-size:14px">Continuamos el segundo nivel</span>
@@ -173,12 +173,6 @@ En los siguientes enlaces podrás visualizar las secciones.
                                     <img style="width: 520px; border-radius: 6px 6px 6px 6px;" alt="Figuras" src="https://www.canva.com/design/DAFIFt_7Rz4/5GfYRLatIvH5eRKWAtj_2A/screen">
                                     <p style="font-size:13px; font-weight: bold;">Figura 1. Casos de pruebas previos a la puesta en marcha</p>
                                 </td>
-                            </tr>
-                            <tr style="font-size: 14px;">
-                                <td style="font-size: 14px; color: #5C6376; vertical-align:center;">
-                                    <img style="width: 520px; border-radius: 6px 6px 6px 6px;" alt="Figuras" src="https://www.canva.com/design/DAHJzAPM_5g/LE2fpWHr9g18dL9cN1dVXw/screen">
-                                    <p style="font-size:13px; font-weight: bold;">Figura 2. Casos de pruebas retorno a estado anterior a la pre-puesta en marcha</p>
-                                </td>
                             </tr></table>
                         <p style="color:#2d1540;font-size:14px"><b>Nota:</b> Los estados de los casos de prueba se interpretan de la siguiente manera:</p>
                         <ul>
@@ -205,206 +199,13 @@ En los siguientes enlaces podrás visualizar las secciones.
                         <h3 style="color: #ffffff; margin-left: 20px; padding: 5px 0 5px 0"><b>Incidentes</b></h3>
                     </div>
                     <div style="margin-top: 20px;">
-                        <div style="padding: 10px 8px 20px 8px">
-                        <table cellspacing="0" cellpadding="0" width="100%" style="border-collapse: collapse; border-spacing: 0; overflow: hidden">
-                            <tbody>
-                                <tr width="100%" style="background: #E0C9D2; border-top:2px solid #ad1448; border-bottom:2px solid #ad1448" height="32">
-                                    <td width="10%" style="font-size: 14px; vertical-align: center; text-align: center; color: #2d1540" height="32">
-                                        <p style="font-size:14px; font-size:12px; line-height:12px">TC</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; vertical-align: center; text-align: center; color: #2d1540" height="32">
-                                        <p style="font-size:14px; font-size:12px; line-height:12px">Descripción</p>
-                                    </td>
-                                    <td width="20%" style="font-size: 14px; vertical-align: center; text-align: center; color: #2d1540" height="32">
-                                        <p style="font-size:14px; font-size:12px; line-height:12px">Asignado</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; vertical-align: center; text-align: center; color: #2d1540" height="32">
-                                        <p style="font-size: 14px; font-size: 12px;line-height: 12px">Estado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC01</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con ventanas nativas de “-–file-selection” de Zenity 4.0.1 en Ubuntu 24.04</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Abierto</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC02</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error al incorporar icono al .exe de Windows 11</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Abierto</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC03</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error en la instalación de .deb en versiones distintas a Ubuntu 25.10</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC04</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con los mensajes en pantalla, mostrar las opciones de pregunta “—question” de zenity en Ubuntu 20.04, 24.04 y 26.04</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC05</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con los mensajes en pantalla, mostrar las opciones de advertencia “--warning” de zenity en Ubuntu 20.04, 24.04 y 26.04</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC06</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con los mensajes en pantalla, mostrar las opciones de información “--info” de zenity en Ubuntu 20.04, 24.04 y 26.04</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC07</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con los mensajes en pantalla, mostrar las opciones de error “--error” de zenity en Ubuntu 20.04, 24.04 y 26.04</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC08</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con fuentes en Ubuntu 25.10, versión de tkinter instalada 9.0</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC09</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error en posición dinámica de la ventana emergente de estructura de formato en Windows</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Abierto</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC11</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error al incorporar icono a las ventana ventana emergente estructura de formato en Windows</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Abierto</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC12</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error al incorporar icono a las ventana ventana emergente agregar personas en Windows</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Abierto</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC13</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error con fuentes en Windows 11, versión de tkinter instalada 8.5</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr>
-                                <tr width="100%" height="32">
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">TC14</p>
-                                    </td>
-                                    <td width="60%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px; text-align: left; padding: 0 6px 0 6px;">Error al guardar archivo en Windows, problemas con el directorio</p>
-                                    </td>
-                                    <td style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540; border-right: 1px solid #ad1448;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Giuliano Viacava</p>
-                                    </td>
-                                    <td width="10%" style="font-size: 14px; color: #5C6376; vertical-align: center; text-align: center; color: #2D1540;" height="32">
-                                        <p style="font-size: 14px; font-size: 12px; line-height: 12px;">Cerrado</p>
-                                    </td>
-                                </tr></tbody>
-                        </table>
+                        <div style="margin: 0 20px 0 20px; padding: 5px 0 10px 0">  
+                            <ul>
+                                <li style="color: #ED1E79; margin-bottom: 10px;">
+                                    <span style="color: #2d1540; font-size:14px">No se reportan incidentes para este requerimiento</span>
+                                </li>
+                            </ul>
+                        </div>
                         </div>
                     </div>
                 </div>
@@ -413,7 +214,7 @@ En los siguientes enlaces podrás visualizar las secciones.
                         <h3 style="color: #ffffff; margin-left:20px; padding:5px 0 5px 0"><b>Consideraciones generales</b></h3>
                     </div>
                     <div style="margin: 0 20px 0 20px; padding: 5px 0 10px 0">
-                        
+                        <p style="font-size:14px; color: #2D1540;">Las consideraciones presentan el mismo comportamiento que descripción del requerimiento, por tanto el usuario podrá determinar si es necesario ingresar un parrafo y luego una lista o solo una lista.</p>
                         <ul>
                             <li style="color: #ed1e79; margin-bottom:10px">
                                 <span style="color: #2d1540; font-size:14px">Permite que usuario reduzca el tiempo en la creación del informe, versus la edición manual del HTML</span>
@@ -461,12 +262,6 @@ En los siguientes enlaces podrás visualizar las secciones.
                                 <li style="color: #ED1E79; margin-bottom: 10px;">
                                     <span style="color: #2D1540; font-size: 14px;">Giuliano Viacava</span>
                                 </li>
-                                <li style="color: #ED1E79; margin-bottom: 10px;">
-                                    <span style="color: #2D1540; font-size: 14px;">Pablo Neruda</span>
-                                </li>
-                                <li style="color: #ED1E79; margin-bottom: 10px;">
-                                    <span style="color: #2D1540; font-size: 14px;">Victor Jara</span>
-                                </li>
                             </ul>
                         </div>
                     </div>
@@ -474,9 +269,6 @@ En los siguientes enlaces podrás visualizar las secciones.
                         <h3 style="color: #491966; padding:5px 0 5px 0"><b>Solicitantes</b></h3>
                         <div>    
                             <ul>
-                                <li style="color: #ED1E79; margin-bottom: 10px;">
-                                    <span style="color:#2D1540; font-size: 14px;">Gabriela Mistral</span>
-                                </li>
                                 <li style="color: #ED1E79; margin-bottom: 10px;">
                                     <span style="color:#2D1540; font-size: 14px;">Violeta Parra</span>
                                 </li>
@@ -494,10 +286,10 @@ En los siguientes enlaces podrás visualizar las secciones.
                                 <tr>
                                 <td style="font-size: 14px; vertical-align:middle" align="center">
                                     <div style="border:1px solid #8b0d38; padding:5px; font-size:14px; font-weight:bold; width:200px; margin-bottom:15px; border-radius: 10px; text-align: center; background: #E0C9D2">
-                                        <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vRdoN31AbkTXRl5dvp_sUFKKYPgl8bcZJreO30SO-Ad7hsXZ48TMMgvaked5RGend-SQ3rX90H1GBug/pubhtml" style="color: #8b0d38" target="_blank">Planificación</a><img src="https://img.icons8.com/?size=100&id=zWS3SNRj7odb&format=png&color=8b0d38" alt="external-link" style="width: 14px; height: 14px; margin-left: 5px">
+                                        <a href="https://github.com/Giulianovfz/seacinforme" style="color: #8b0d38" target="_blank">Planificación</a><img src="https://img.icons8.com/?size=100&id=zWS3SNRj7odb&format=png&color=8b0d38" alt="external-link" style="width: 14px; height: 14px; margin-left: 5px">
                                     </div>
                                     <div style="border:1px solid #8b0d38; padding:5px; font-size:14px; font-weight:bold; width:200px; margin-bottom:15px; border-radius: 10px; text-align: center; background: #E0C9D2">
-                                        <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vRdoN31AbkTXRl5dvp_sUFKKYPgl8bcZJreO30SO-Ad7hsXZ48TMMgvaked5RGend-SQ3rX90H1GBug/pubhtml" style="color: #8b0d38" target="_blank">Evidencias</a><img src="https://img.icons8.com/?size=100&id=zWS3SNRj7odb&format=png&color=8b0d38" alt="external-link" style="width: 14px; height: 14px; margin-left: 5px">
+                                        <a href="https://github.com/Giulianovfz/seacinforme" style="color: #8b0d38" target="_blank">Evidencias</a><img src="https://img.icons8.com/?size=100&id=zWS3SNRj7odb&format=png&color=8b0d38" alt="external-link" style="width: 14px; height: 14px; margin-left: 5px">
                                     </div> 
                                 </td>
                                 </tr>
