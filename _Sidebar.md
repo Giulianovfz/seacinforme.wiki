@@ -1,0 +1,18 @@
+# Navegación
+
+- [Inicio](Home.md)
+- [Instalación](Instalacion.md)
+  - [Windows](Instalacion-windows.md)
+  - [Ubuntu](Instalacion-ubuntu.md)
+- [Uso](Uso)
+  - [Inicio]()
+  - [Sección Encabezado](Encabezado.md)
+  - [Sección Descripción del requerimiento](Descripcion-requerimiento.md)
+  - [Sección Figura](Figura.md)
+  - [Sección Incidentes](Incidentes.md)
+  - [Sección Consideraciones generales](Consideraciones-generales.md)
+  - [Sección Responsables](Responsables.md)
+  - [Sección Solicitantes](Solicitantes.md)
+  - [Sección Planificación y evidencia](Planificacion-y-evidencia.md)
+  - [Sección Generar informe](Generar-informe.md)
+  - [Salir]()
