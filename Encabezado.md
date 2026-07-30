@@ -3,13 +3,11 @@
 ## En el informe
 
 Esta es la sección Encabezado en el informe
-<div style="padding: 15px 10px 8px 10px; color:#fff; background: linear-gradient(45deg, #740b2f, #ad1448, #8b0d38); border-radius:6px">
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-weight: 300; font-style:italic">SEACINFORME-UBUNTU-003</p>
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 20px; font-weight: bold">Crear un informe de la ejecución de un requerimiento, con estructura HTML para enviar por correo electrónic</p>
-                    <p style="font-size: 14px;margin: 4.8px; font-size: 12px; font-style: italic"><img src="https://img.icons8.com/?size=100&amp;id=39007&amp;format=png&amp;color=ffffff" width="14px" alt="calendar-plus"> 24/07/2026 - 24/07/2026</p>
-                    <div style="margin-left: 10px; margin-top: 5px"><p style="color: #000000; border-radius:4px; width:200px; text-align:center; font-size:12px; font-weight:600; padding:5px; background: #FD7E14"><b>En progreso</b></p>
-                    </div>
-        </div>
+![Informe de calidad sección encabezado aprobado](images/encabezado/informe_calidad_encabezado_aprobado.png)
+
+![Informe de calidad sección encabezado en progreso](images/encabezado/informe_calidad_encabezado_progreso.png)
+
+![Informe de calidad sección encabezado rechazado](images/encabezado/informe_calidad_encabezado_rechazado.png)
 
 ## Seacinforme encabezado
 Estos son todos los campos que se encuentran en la sección encabezado.
