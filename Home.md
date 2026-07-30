@@ -10,5 +10,9 @@ La licencia permite que el usuario pueda crear informes de forma gratuita, es de
 - Windows 11 o superior
 - Ubuntu 22.04 o superior
 
-# [Instalación](Instalacion.md)
+# Instalación
 
+| Sistema | Enlace                                           |
+| ------- | ------------------------------------------------ |
+| Windows | [Instalación en Windows](Instalacion-windows.md) |
+| Ubuntu  | [Instalación en Ubuntu](Instalacion-ubuntu.md)   |
