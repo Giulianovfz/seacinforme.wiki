@@ -1,11 +1,13 @@
 # Navegación
 
 - [Inicio](Home)
-- [Instalación](Instalacion)
-  - [Windows](Instalacion-windows)
-  - [Ubuntu](Instalacion-ubuntu)
-- [Uso](Uso)
-  - [Inicio]()
+  - [Requisitos del sistema](Home#requisitos-del-sistema)
+  - [Instalación](Instalacion)
+    - [Windows](Instalacion-windows)
+    - [Ubuntu](Instalacion-ubuntu)
+  - [Informe de calidad](Home#este-es-el-informe)
+- [Uso de Seacinforme](Home#uso-de-seacinforme)
+  - [Pantalla de Inicio](Home#pantalla-de-inicio)
   - [Sección Encabezado](Encabezado)
   - [Sección Descripción del requerimiento](Descripcion-requerimiento)
   - [Sección Figura](Figura)

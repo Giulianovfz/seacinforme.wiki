@@ -72,13 +72,16 @@ treeView-beta
 
 <br>
 
-# Este es el informe
+# Informe de calidad
 
+Este es el informe que genera el software Seacinforme
 ![Informe de calidad](images/informe_de_calidad.png)
 
 <br>
 
 # Uso de Seacinforme
+
+## Pantalla de inicio
 
 Haz clic en el ícono de la aplicación y visualiza la primera ventana:
 
