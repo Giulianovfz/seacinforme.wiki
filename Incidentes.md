@@ -1,5 +1,87 @@
 # Sección Incidentes
 
+En esta sección tienes dos procesos, el primero es Sin incidentes este agregara una lista con un elemento indicando "No se reportan incidentes para estes requerimiento" y el segundo con incidentes en el cual se creara una tabla a la cuál debes importar, eliminar si es necesario y luego utilizar los incidentes reportados.
+
+## En el informe
+
+Ejemplo 1, se produce presionando el botón sin indicentes, y el informe se vera el mensaje "No se reportan incidentes para este requerimeinto"
 ![Informe de calidad sección incidentes](images/incidentes/informe_calidad_sin_incidentes.png)
 
+Ejemplo 2, se produce cuando importar los incidentes de una hoja de calculo .xlsx, y luego presionas el botón utilizar incidentes
 ![Informe de calidad sección incidentes](images/incidentes/informe_calidad_incidentes.png)
+
+# Seacinforme incidentes
+
+## Incio de la sección
+
+![inicio sección](images/incidentes/seccion_incidentes.png)
+
+## Sin incidentes
+
+Si presionas el botón sin incidentes
+![botón sin sin incidentes](images/incidentes/seccion_incidentes_boton_sin_incidentes.png)
+
+Aparecera en la pantalla el mensaje indicando que no hay incidentes para el requerimiento
+![Presionar botón sin incidentes](images/incidentes/seccion_incidentes_boton_presionar_sin_incidentes.png)
+
+## Exportar formato
+
+Presiona el botón exportar formato.
+![Botón exportar](images/incidentes/seccion_incidentes_boton_exportar.png)
+
+Luego de presionar el botón exportar veras la ventana de archivos de tú sistema operativo ya sea Windows o Ubuntu, se mostrar el nombre por defecto "incidentes.xlsx" lo puedes guardar con ese nombre o el que tú prefieras pero debe mantener la extensión ".xlsx"
+![Ventana de archivos](images/incidentes/seccion_incidentes_exportando.png)
+
+Mensaje con la ruta, en la cual guardaste el archivo .xlsx
+![ruta del archivo .xlsx](images/incidentes/ruta_del_xlsx_exportado.png)
+
+Al abrir el archivo exportado, veras 4 columnas:
+
+- ID
+- Descripción
+- Asignado
+- Estado
+
+No puedes modificar el nombre de la hoja de calculos, y en la fila 1 deben permancer los encabezados de las columnas
+![Archivo exportado](images/incidentes/exportar_formato_xlsx.png)
+
+La tabla puede ser rellenada con los datos que tu estimes conveniente, te dejo una referencia para cada columna
+
+- ID: corresponde los números o códigos que le asignaste a los casos de pruebas
+- Descripción: Describes el incidentes presentado
+- Asignado: La persona encargada de entregar solución al incidente
+- Estado: Situación en la que se encuentra el incidentes
+
+## Importar Incidentes
+
+Presiona el botón exportar incidentes, para comenzar la busqueda del archivo
+![Botón importar incidentes](images/incidentes/seccion_incidentes_boton_importar.png)
+
+Selecciona el archivo con la extensión .xlsx, en el cuál tiene los incidentes
+![Buscando el archivo .xlsx](images/incidentes/seccion_incidentes_importando.png)
+
+Así se visualizan los datos importados desde el archivo
+![Renderizado de la hoja de calculos](images/incidentes/seccion_incidentes_importados.png)
+
+## Eliminar incidentes
+
+Si necesitas eliminar incidentes debes seleccionar el primer realizando clic, y luego si necesitas más debes mantener presionada la tecla "Ctrl + clic" en el incidentes que quieres agregar, si finalizaste la selección libera la tecla "Ctrl".
+
+![Seleccionar incidentes](images/incidentes/seccion_incidentes_seleccionando.png)
+
+Cuando ya definiste todos los incidentes a eliminar, debes presionar el botón eliminar incidentes
+![Eliminar incidentes](images/incidentes/seccion_incidentes_seleccionar_eliminar.png)
+
+Luego de presionar el botón eliminar, se desplegara el mensaje con el ID de los incidentes a eliminar, fueron seleccionados correctamente presiona aceptar, si necesitas deseleccionar incidentes presiona "Ctrl + clic" en incidente.
+![Mensaje con incidentes a eliminar](images/incidentes/seccion_incidentes_eliminando.png)
+
+Así veras los incidentes sin eliminar y que utilizaras en el informe.
+![Luego de eliminar](images/incidentes/seccion_incidentes_despues_de_eliminar.png)
+
+## Utilizar incidentes
+
+Todos los incidentes que están cargados, descontando los eliminados se agregarán al informe
+![Botón utilizar](images/incidentes/seccion_incidentes_utilizar_indicentes.png)
+
+Se muestra el mensaje "Se agregaron todos los incidentes al informe", no se limpia la pantalla con los incidentes para que los puedas verificar, al realizar el cambio de sección se eliminan todos los indicentes de la pantalla.
+![Utilizando incidentes](images/incidentes/seccion_incidentes_utilizando.png)
