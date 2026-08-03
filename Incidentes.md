@@ -19,7 +19,7 @@ Ejemplo 2, se produce cuando importar los incidentes de una hoja de calculo .xls
 ## Sin incidentes
 
 Si presionas el botón sin incidentes
-![botón sin sin incidentes](images/incidentes/seccion_incidentes_boton_sin_incidentes.png)
+![botón sin incidentes](images/incidentes/seccion_incidentes_boton_sin_incidentes.png)
 
 Aparecera en la pantalla el mensaje indicando que no hay incidentes para el requerimiento
 ![Presionar botón sin incidentes](images/incidentes/seccion_incidentes_boton_presionar_sin_incidentes.png)

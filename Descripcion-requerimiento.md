@@ -1,11 +1,13 @@
 # Sección Descripción del requerimiento
 
+Esta es la sección, puedes ingresar solo texto siguendo la estructura de formato establecida.
+
 ## En el informe
 
-Esta es la sección descripción requerimiento en el informe, ejemplo 1 de texto ingresado al campo
+Ejemplo 1 de texto ingresado al campo
 ![Informe de calidad sección descripción](images/descripcion%20requerimiento/informe_calidad_descripcion_parrafo_lista.png)
 
-ejemplo 2 de texto ingresado al campo
+Ejemplo 2 de texto ingresado al campo
 ![Informe de calidad sección descripción con salto de linea](images/descripcion%20requerimiento/informe_calidad_descripcion_parrafo_br_lista.png)
 
 # Seacinforme descripción requerimiento
