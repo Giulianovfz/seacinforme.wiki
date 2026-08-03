@@ -78,10 +78,33 @@ Luego de presionar el botón eliminar, se desplegara el mensaje con el ID de los
 Así veras los incidentes sin eliminar y que utilizaras en el informe.
 ![Luego de eliminar](images/incidentes/seccion_incidentes_despues_de_eliminar.png)
 
+### Eliminar conjunto de incidentes
+
+También puedes seleccionar un conjunto de incidentes, debes realizar clic en el incidente inicial y luego presionar la combinación "Shift + clic" en el incidente final. Revisemos el siguiente ejemplo: El ID=TC09 es el inicio del conjunto y el TC14 es el fin del conjunto
+![Seleccionar conjunto](images/incidentes/seccion_incidentes_seleccionar_conjunto.png)
+
+Con el conjunto de incidentes selecionados, presiona el botón eliminar
+![Botón eliminar conjunto](images/incidentes/seccion_incidentes_boton_eliminar_conjunto.png)
+
+Visualizaras el mensaje con los ID del conjunto de incidentes que seleccionaste
+![Mensaje eliminar conjunto](images/incidentes/seccion_incidentes_eliminando_conjunto.png)
+
+### Eliminar todos los incidentes
+
+Al importar el archivo, seleccionaste un archivo que no corresponde a tú requerimiento, debes realizar clic en el incidente inicial y luego presionar la combinación "Shift + clic" en el incidente final, eliminalos e importa el archivo correcto. Si luego de utilizar los incidentes te distes cuenta que no era el archivo correcto, debes presionar el botón eliminar incidentes y volver a importar. Revisemos el siguiente ejemplo: El ID=TC01 es el inicio del conjunto y el TC15 es el fin del conjunto
+![Seleccionar todo](images/incidentes/seccion_incidentes_seleccionar_todo.png)
+
+Con el conjunto de incidentes selecionados, presiona el botón eliminar
+![Botón eliminar todo](images/incidentes/seccion_incidentes_boton_eliminar_todo.png)
+
+Visualizaras el mensaje con todos los ID de incidentes que importaste
+![Mensaje eliminar todo](images/incidentes/seccion_incidentes_eliminando_todo_importado.png)
+
 ## Utilizar incidentes
 
-Todos los incidentes que están cargados, descontando los eliminados se agregarán al informe
+Todos los incidentes que están cargados, descontando los eliminados se agregarán al informe, no debes seleccionar nada, por defecto selecciona todos los incidentes.
 ![Botón utilizar](images/incidentes/seccion_incidentes_utilizar_indicentes.png)
 
 Se muestra el mensaje "Se agregaron todos los incidentes al informe", no se limpia la pantalla con los incidentes para que los puedas verificar, al realizar el cambio de sección se eliminan todos los indicentes de la pantalla.
 ![Utilizando incidentes](images/incidentes/seccion_incidentes_utilizando.png)
+
