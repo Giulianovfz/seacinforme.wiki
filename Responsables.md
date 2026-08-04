@@ -1,6 +1,6 @@
 # Sección Responsables
 
-Esta sección se encuentra en el informe en la sección Personas involucradas. Responsables simpre genera un lista desde 1 elemento a todos los que sean necesarios.
+Esta sección se encuentra en el informe en la sección Personas involucradas. Responsables siempre genera una lista desde 1 elemento a todos los que sean necesarios. Los responsables tienen orden alfabético (ascendente A → Z) esto aplica únicamente al nombre, esto aplica para el informe y la vista de responsables.
 ![Informe de calidad sección Responsables](images/informe_calidad_personas.png)
 
 # Seacinforme responsables
@@ -32,18 +32,84 @@ Así queda el campo de responsables luego de agregar a una persona.
 ![Persona agregada](images/responsables/seccion_responsables_1_persona.png)
 
 ## Seleccionar responsables
-![](images/responsables/)
-![](images/responsables/)
-![](images/responsables/)
-![](images/responsables/)
-![](images/responsables/)
+
+Si vas a seleccionar a un solo responsables debes realizar clic en el nombre.
+![Seleccionar persona](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
+
+Presionar botón seleccionar responsables, luego de seleccionar nombre o nombres
+![Botón seleccionar un responsable 1 responsable](images/responsables/seccion_responsables_boton_utilizar_1_persona.png)
+
+Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccionado}?". Al aceptar se agrega al informe la persona responsable seleccionada
+![Mensaje responsable seleccionado](images/responsables/seccion_responsables_seleccionando_1_persona.png)
+
+### Selección selecctiva de responsable
+
+Para realizar una selección selectiva, debes realizar un clic en el primer responsable y los demas los selecciona con "Ctrl + clic". Ejemplo realiza clic en "Victor Jara" y luego presiona "Ctrl + clic" y selecciona a "Giuliano Viacava" el orden es indiferente.
+![Seleccionar 2 responsables](images/responsables/seccion_responsables_seleccionar_2_personas.png)
+
+Con los 2 responsables seleccionados
+![Botón Seleccionar responsables 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
+
+Aparece el mensaje con los 2 nombres de los responsables.
+![Mensaje selecciona 2 responsables](images/responsables/seccion_responsables_seleccionando_2_personas.png)
+
+
+### Seleccionar todos los responsables
+
+Para realizar la selección de todos los nombre que existen en responsables debes definir un nombre para el inicio y fin. Debes realizar clic en el nombre de inicio y luego presionar "Shift + clic" en el nombre que estableciste como fin. Ejemplo inicio="Giuliano Viacava" realizar clic, fin="Victor Jara" presionar "Shift + clic" y así se seleccionan todos los nombres, también puedes invertir el inicio y el fin obteniendo el mismo resultado.
+![Seleccionando todos los nombre](images/responsables/seccion_responsables_seleccionar_todo.png)
+
+Con todos los responsables seleccionado, presiona el botón seleccionar responsables
+![Botón seleccionar responsables todos los responsables](images/responsables/seccion_responsables_boton_utilizar_todo.png)
+
+Aparecera el mensaje con todos los responsables seleccionados.
+![Mensaje selecciona todos los responsables](images/responsables/seccion_responsables_seleccionando_todo.png)
+
+
+### Seleccionar conjunto de responsables
+
+Para realizar la selección a un conjunto de responsables debes establecer un nombre de incio y un nombre de termino. Selecciona con clic el nombre de inicio y con "Shift + clic" el nombre de termino. Ejemplo inicio="Nicanor Parra" termino="Victor Jara".
+![Seleccionar conjunto](images/responsables/seccion_responsables_seleccionar_conjunto.png)
+
+![Botón utilizar responsables](images/responsables/seccion_responsables_boton_utilizar_conjunto.png)
+
+![Mensaje conjunto de responsables](images/responsables/seccion_responsables_seleccionando_conjunto.png)
 
 
 ## Eliminar responsables
 
+Selecciona el responsable a eliminar.
+![Seleccionar responsables](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
+
+Presiona el botón eliminar.
+![Botón eliminar responsables](images/responsables/seccion_responsables_boton_eliminar.png)
+
+Visualizaras el mensaje "¿Está seguro que quieres eliminar el registro {responsable_seleccionado}", presiona Aceptar para eliminarlo definitivamente.
+![Mensaje eliminando responsable](images/responsables/seccion_responsables_eliminado_1_persona.png)
+
+Luego de eliminar al único responsable agregado.
+![Sin responsables](images/responsables/seccion_responsables.png)
+
+### Selección selecctiva de responsable
+
+
+
+### Seleccionar todos los responsables
+
+
+### Seleccionar conjunto de responsables
 ![](images/responsables/)
+
 ![](images/responsables/)
+
 ![](images/responsables/)
+
 ![](images/responsables/)
+
 ![](images/responsables/)
+
+![](images/responsables/)
+
+![](images/responsables/)
+
 ![](images/responsables/)
