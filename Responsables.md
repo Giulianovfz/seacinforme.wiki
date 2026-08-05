@@ -33,6 +33,24 @@ Así queda el campo de responsables luego de agregar a una persona.
 
 ## Seleccionar responsables
 
+### Seleccionar selectivamente
+
+Para realizar una selección selectiva, debes realizar un clic en el primer responsable y los demas los selecciona con "Ctrl + clic". Ejemplo realiza clic en "Victor Jara" y luego presiona "Ctrl + clic" y selecciona a "Giuliano Viacava" el orden es indiferente.
+![Seleccionar 2 responsables](images/responsables/seccion_responsables_seleccionar_2_personas.png)
+
+
+### Seleccionar todo
+
+Para realizar la selección de todos los nombre que existen en responsables debes definir un nombre para el inicio y fin. Debes realizar clic en el nombre de inicio y luego presionar "Shift + clic" en el nombre que estableciste como fin. Ejemplo inicio="Giuliano Viacava" realizar clic, fin="Victor Jara" presionar "Shift + clic" y así se seleccionan todos los nombres, también puedes invertir el inicio y el fin obteniendo el mismo resultado.
+![Seleccionando todos los nombre](images/responsables/seccion_responsables_seleccionar_todo.png)
+
+### Seleccionar conjunto
+
+Para realizar la selección a un conjunto de responsables debes establecer un nombre de incio y un nombre de termino. Selecciona con clic el nombre de inicio y con "Shift + clic" el nombre de termino. Ejemplo inicio="Nicanor Parra" termino="Victor Jara".
+![Seleccionar conjunto](images/responsables/seccion_responsables_seleccionar_conjunto.png)
+
+## Utilizar responsables
+
 Si vas a seleccionar a un solo responsables debes realizar clic en el nombre.
 ![Seleccionar persona](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
 
@@ -42,10 +60,7 @@ Presionar botón seleccionar responsables, luego de seleccionar nombre o nombres
 Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccionado}?". Al aceptar se agrega al informe la persona responsable seleccionada
 ![Mensaje responsable seleccionado](images/responsables/seccion_responsables_seleccionando_1_persona.png)
 
-### Selección selecctiva de responsable
-
-Para realizar una selección selectiva, debes realizar un clic en el primer responsable y los demas los selecciona con "Ctrl + clic". Ejemplo realiza clic en "Victor Jara" y luego presiona "Ctrl + clic" y selecciona a "Giuliano Viacava" el orden es indiferente.
-![Seleccionar 2 responsables](images/responsables/seccion_responsables_seleccionar_2_personas.png)
+### Utilizar selecctivamente de responsable
 
 Con los 2 responsables seleccionados
 ![Botón Seleccionar responsables 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
@@ -54,10 +69,7 @@ Aparece el mensaje con los 2 nombres de los responsables.
 ![Mensaje selecciona 2 responsables](images/responsables/seccion_responsables_seleccionando_2_personas.png)
 
 
-### Seleccionar todos los responsables
-
-Para realizar la selección de todos los nombre que existen en responsables debes definir un nombre para el inicio y fin. Debes realizar clic en el nombre de inicio y luego presionar "Shift + clic" en el nombre que estableciste como fin. Ejemplo inicio="Giuliano Viacava" realizar clic, fin="Victor Jara" presionar "Shift + clic" y así se seleccionan todos los nombres, también puedes invertir el inicio y el fin obteniendo el mismo resultado.
-![Seleccionando todos los nombre](images/responsables/seccion_responsables_seleccionar_todo.png)
+### Utilizar todos los responsables
 
 Con todos los responsables seleccionado, presiona el botón seleccionar responsables
 ![Botón seleccionar responsables todos los responsables](images/responsables/seccion_responsables_boton_utilizar_todo.png)
@@ -66,10 +78,7 @@ Aparecera el mensaje con todos los responsables seleccionados.
 ![Mensaje selecciona todos los responsables](images/responsables/seccion_responsables_seleccionando_todo.png)
 
 
-### Seleccionar conjunto de responsables
-
-Para realizar la selección a un conjunto de responsables debes establecer un nombre de incio y un nombre de termino. Selecciona con clic el nombre de inicio y con "Shift + clic" el nombre de termino. Ejemplo inicio="Nicanor Parra" termino="Victor Jara".
-![Seleccionar conjunto](images/responsables/seccion_responsables_seleccionar_conjunto.png)
+### Utilizar un conjunto de responsables
 
 ![Botón utilizar responsables](images/responsables/seccion_responsables_boton_utilizar_conjunto.png)
 
@@ -85,31 +94,29 @@ Presiona el botón eliminar.
 ![Botón eliminar responsables](images/responsables/seccion_responsables_boton_eliminar.png)
 
 Visualizaras el mensaje "¿Está seguro que quieres eliminar el registro {responsable_seleccionado}", presiona Aceptar para eliminarlo definitivamente.
-![Mensaje eliminando responsable](images/responsables/seccion_responsables_eliminado_1_persona.png)
+![Mensaje eliminando responsable](images/responsables/seccion_responsables_eliminando_1_persona.png)
 
 Luego de eliminar al único responsable agregado.
 ![Sin responsables](images/responsables/seccion_responsables.png)
 
-### Selección selecctiva de responsable
+### Eliminar selecctivamente de responsable
+
+ELiminación selecctiva de responsables
+![](images/responsables/seccion_responsables_boton_eliminar_2_personas_seleccion.png)
+
+![](images/responsables/seccion_responsables_eliminando_2_personas_seleccion.png)
+
+### Eliminar todos los responsables
+
+Eliminación de todos los responsables
+![Botón eliminar todos los responsables](images/responsables/seccion_responsables_boton_eliminar_todo.png)
 
 
+![Mensaje eliminar todos los responsables](images/responsables/seccion_responsables_eliminando_todos_registros.png)
 
-### Seleccionar todos los responsables
+### Eliminar conjunto de responsables
 
+Eliminación de conjunto de responsables
+![Botón eliminar 2 responsables](images/responsables/seccion_responsables_boton_eliminar_2_personas_conjunto.png)
 
-### Seleccionar conjunto de responsables
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
-
-![](images/responsables/)
+![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_2_personas_conjunto.png)
