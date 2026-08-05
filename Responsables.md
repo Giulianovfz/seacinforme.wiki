@@ -7,6 +7,7 @@ Esta sección se encuentra en el informe en la sección Personas involucradas. R
 
 ## Incio de la sección
 
+Al ingresar a la sección está es la primera pantalla que veras.
 ![inicio sección](images/responsables/seccion_responsables.png)
 
 ## Agregar responsables
@@ -60,7 +61,7 @@ Presionar botón seleccionar responsables, luego de seleccionar nombre o nombres
 Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccionado}?". Al aceptar se agrega al informe la persona responsable seleccionada
 ![Mensaje responsable seleccionado](images/responsables/seccion_responsables_seleccionando_1_persona.png)
 
-### Utilizar selecctivamente de responsable
+### Utilizar selectivamente de responsable
 
 Con los 2 responsables seleccionados
 ![Botón Seleccionar responsables 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
@@ -99,16 +100,16 @@ Visualizaras el mensaje "¿Está seguro que quieres eliminar el registro {respon
 Luego de eliminar al único responsable agregado.
 ![Sin responsables](images/responsables/seccion_responsables.png)
 
-### Eliminar selecctivamente de responsable
+### Eliminar selectivamente de responsable
 
-ELiminación selecctiva de responsables
-![](images/responsables/seccion_responsables_boton_eliminar_2_personas_seleccion.png)
+Luego de seleccionar selectivamente a los responsables, se inicia el proceso de eliminación.
+![Botón eliminar selectivamente](images/responsables/seccion_responsables_boton_eliminar_2_personas_seleccion.png)
 
-![](images/responsables/seccion_responsables_eliminando_2_personas_seleccion.png)
+![Mensaje eliminar selectivamente](images/responsables/seccion_responsables_eliminando_2_personas_seleccion.png)
 
 ### Eliminar todos los responsables
 
-Eliminación de todos los responsables
+Luego de seleccionar todos los responsables, se inicia el proceso de eliminación.
 ![Botón eliminar todos los responsables](images/responsables/seccion_responsables_boton_eliminar_todo.png)
 
 
@@ -116,7 +117,7 @@ Eliminación de todos los responsables
 
 ### Eliminar conjunto de responsables
 
-Eliminación de conjunto de responsables
+Luego de seleccionar un conjunto de responsables, se inicia el proceso de eliminación.
 ![Botón eliminar 2 responsables](images/responsables/seccion_responsables_boton_eliminar_2_personas_conjunto.png)
 
 ![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_2_personas_conjunto.png)
