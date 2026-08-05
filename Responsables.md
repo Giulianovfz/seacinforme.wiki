@@ -56,7 +56,7 @@ Si vas a seleccionar a un solo responsables debes realizar clic en el nombre.
 ![Seleccionar persona](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
 
 Presionar botón seleccionar responsables, luego de seleccionar nombre o nombres
-![Botón seleccionar un responsable 1 responsable](images/responsables/seccion_responsables_boton_utilizar_1_persona.png)
+![Botón seleccionar un responsable](images/responsables/seccion_responsables_boton_utilizar_1_persona.png)
 
 Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccionado}?". Al aceptar se agrega al informe la persona responsable seleccionada
 ![Mensaje responsable seleccionado](images/responsables/seccion_responsables_seleccionando_1_persona.png)
@@ -64,7 +64,7 @@ Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccio
 ### Utilizar selectivamente de responsable
 
 Con los 2 responsables seleccionados
-![Botón Seleccionar responsables 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
+![Botón Seleccionar 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
 
 Aparece el mensaje con los 2 nombres de los responsables.
 ![Mensaje selecciona 2 responsables](images/responsables/seccion_responsables_seleccionando_2_personas.png)
@@ -73,7 +73,7 @@ Aparece el mensaje con los 2 nombres de los responsables.
 ### Utilizar todos los responsables
 
 Con todos los responsables seleccionado, presiona el botón seleccionar responsables
-![Botón seleccionar responsables todos los responsables](images/responsables/seccion_responsables_boton_utilizar_todo.png)
+![Botón seleccionar todos los responsables](images/responsables/seccion_responsables_boton_utilizar_todo.png)
 
 Aparecera el mensaje con todos los responsables seleccionados.
 ![Mensaje selecciona todos los responsables](images/responsables/seccion_responsables_seleccionando_todo.png)
