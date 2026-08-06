@@ -55,13 +55,13 @@ Para realizar la selección a un conjunto de solicitantes debes establecer un no
 ## Utilizar solicitantes
 
 Si vas a seleccionar a un solo solicitantes debes realizar clic en el nombre.
-![Seleccionar persona](images/solicitantes/seccion_solicitantes_seleccionar_1_persona_u.png)
+![Seleccionar persona](images/solicitantes/seccion_solicitantes_seleccionar_1_persona.png)
 
 Presionar botón seleccionar solicitantes, luego de seleccionar nombre o nombres
 ![Botón seleccionar un solicitantes](images/solicitantes/seccion_solicitantes_boton_utilizar_1_persona.png)
 
 Se muestra un mensaje indicando "¿Añadirás al informe a {solicitantes_seleccionado}?". Al aceptar se agrega al informe la persona solicitantes seleccionada
-![Mensaje solicitantes seleccionado](images/solicitantes/seccion_solicitantes_seleccionando_1_persona.png)
+![Mensaje solicitantes seleccionado](images/solicitantes/seccion_solicitantes_utilizando_1_persona.png)
 
 ### Utilizar selectivamente de solicitantes
 
@@ -69,7 +69,7 @@ Con los 3 solicitantes seleccionados
 ![Botón Seleccionar 3 solicitantes](images/solicitantes/seccion_solicitantes_boton_utilizar_3_personas.png)
 
 Aparece el mensaje con los 3 nombres de los solicitantes.
-![Mensaje selecciona 3 solicitantes](images/solicitantes/seccion_solicitantes_seleccionando_3_personas.png)
+![Mensaje selecciona 3 solicitantes](images/solicitantes/seccion_solicitantes_utilizando_3_personas.png)
 
 
 ### Utilizar todos los solicitantes
@@ -78,20 +78,20 @@ Con todos los solicitantes seleccionado, presiona el botón seleccionar solicita
 ![Botón seleccionar todos los solicitantes](images/solicitantes/seccion_solicitantes_boton_utilizar_todo.png)
 
 Aparecera el mensaje con todos los solicitantes seleccionados.
-![Mensaje selecciona todos los solicitantes](images/solicitantes/seccion_solicitantes_seleccionando_todo.png)
+![Mensaje selecciona todos los solicitantes](images/solicitantes/seccion_solicitantes_utilizando_todo.png)
 
 
 ### Utilizar un conjunto de solicitantes
 
 ![Botón utilizar solicitantes](images/solicitantes/seccion_solicitantes_boton_utilizar_conjunto.png)
 
-![Mensaje conjunto de solicitantes](images/solicitantes/seccion_solicitantes_seleccionando_conjunto.png)
+![Mensaje conjunto de solicitantes](images/solicitantes/seccion_solicitantes_utilizando_conjunto.png)
 
 
 ## Eliminar solicitantes
 
 Selecciona el solicitantes a eliminar.
-![Seleccionar solicitantes](images/solicitantes/seccion_solicitantes_seleccionar_1_persona_u.png)
+![Seleccionar solicitantes](images/solicitantes/seccion_solicitantes_seleccionar_1_persona.png)
 
 Presiona el botón eliminar.
 ![Botón eliminar solicitantes](images/solicitantes/seccion_solicitantes_boton_eliminar.png)
