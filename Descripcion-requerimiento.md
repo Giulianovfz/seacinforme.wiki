@@ -1,24 +1,26 @@
 # Sección Descripción del requerimiento
 
-Esta es la sección, puedes ingresar solo texto siguendo la estructura de formato establecida.
+En esta sección solo se puede ingresar texto, siguiendo la estructura de formato establecida.
 
-## En el informe
+## Sección Descripción del requerimiento en el informe
 
-Ejemplo 1 de texto ingresado al campo
+Ejemplo 1, texto ingresado al campo: párrafo + lista no ordenada que contiene hipervínculos (enlaces).
+
 ![Informe de calidad sección descripción](images/descripcion%20requerimiento/informe_calidad_descripcion_parrafo_lista.png)
 
-Ejemplo 2 de texto ingresado al campo
-![Informe de calidad sección descripción con salto de linea](images/descripcion%20requerimiento/informe_calidad_descripcion_parrafo_br_lista.png)
+Ejemplo 2, texto ingresado al campo: párrafo + salto de línea + lista no ordenada que contiene hipervínculos (enlaces).
 
-# Seacinforme descripción requerimiento
+![Informe de calidad sección descripción con salto de línea](images/descripcion%20requerimiento/informe_calidad_descripcion_parrafo_br_lista.png)
 
-## Inicio de la sección descripción requerimiento
+# Sección Descripción del requerimiento en Seacinforme
+
+## Inicio de la sección
 
 ![Sección descripción requerimiento inicio](images/descripcion%20requerimiento/seccion_descripcion.png)
 
 ## Estructura del formato
 
-Al presionar el botón estructura de formato podrás visualizar las combinaciones que puedes crear para el texto, cuenta con ejemplos incluidos, para que no sea necesario memorizar el formato y siempre que tengas dudas lo puedes presionar.
+Al presionar el botón Estructura de formato podrás ver las combinaciones que puedes crear para el texto. Incluye ejemplos, así no necesitas memorizar el formato y puedes consultarlo cuando tengas dudas.
 
 ![Sección descripción requerimiento estructura](images/descripcion%20requerimiento/seccion_descripcion_boton_estructura_formato.png)
 
@@ -26,21 +28,27 @@ Al presionar el botón estructura de formato podrás visualizar las combinacione
 
 ## Ingresando datos al campo de texto
 
-Acontinuación se muestran 2 ejemplo de textos ingresados al campo de texto, si quieres realizar otras combinaciones debes revisar la estructura de formato.
+A continuación se muestran dos ejemplos de textos ingresados al campo de texto, si quieres realizar otras combinaciones debes revisar la estructura de formato.
 
 Ingreso de datos al campo de texto, ejemplo 1
 ![Sección descripción requerimiento ingreso texto1](images/descripcion%20requerimiento/seccion_descripcion_ingreso_texto1.png)
 
 Ingreso de datos al campo de texto, ejemplo 2
-![Sección descripción requerimiento ingreso texto1](images/descripcion%20requerimiento/seccion_descripcion_ingreso_texto2.png)
+![Sección descripción requerimiento ingreso texto2](images/descripcion%20requerimiento/seccion_descripcion_ingreso_texto2.png)
 
 ## Utilizar descripción
 
+Luego del ingreso del texto, debes hacer clic en el botón Utilizar para que este se añada al informe.
+
 ![Sección descripción requerimiento utilizar](images/descripcion%20requerimiento/seccion_descripcion_boton_utilizar.png)
+
+Una vez añadido el texto, se mostrará un mensaje: "La descripción del requerimiento ingresada fue agregada con éxito al informe".
 
 ![Sección descripción requerimiento guardando](images/descripcion%20requerimiento/seccion_descripcion_utilizando.png)
 
 ## Eliminar descripción
+
+Si ingresaste un texto y te diste cuenta de que no era el correcto, presiona el botón Eliminar y se limpiará el campo de texto. Si ya hiciste clic en Utilizar y necesitas cambiar el texto, vuelve a presionar Eliminar y se limpiarán los datos almacenados.
 
 ![Sección descripción requerimiento eliminar](images/descripcion%20requerimiento/seccion_descripcion_boton_eliminar.png)
 
