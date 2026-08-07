@@ -1,14 +1,14 @@
 # Seacinforme v0.1.0 - Manual de uso
 
 # ¿Qué es Seacinforme?
-Seacinforme es un software de escritorio que permite crear informes en **HTML**. La estructura del informe está establecida. Esta no puede ser cambiada, pero al tener el informe en **HTML** puedes editarlo con el editor de texto de tu preferencia.
+Seacinforme es un programa de escritorio que permite crear informes en HTML. La estructura del informe está fijada y no se puede modificar, pero, al tratarse de un archivo HTML, puedes editarlo con el editor de texto de tu preferencia.
 
-La licencia permite que el usuario pueda crear informes de forma gratuita. Es de código cerrado. [Puedes leer la licencia](/LICENSE.es)
+Seacinforme es gratuito, pero de código cerrado. [Puedes leer la licencia](/LICENSE.es)
 
 # Requisitos del sistema
 
-- Windows 11 o superior
-- Ubuntu 22.04 o superior
+- Windows 11 o posterior.
+- Ubuntu 22.04 o posterior.
 
 # Instalación
 
@@ -31,7 +31,7 @@ config:
         filenameIcons:
             html: 'logos:html'
     themeVariables:
-        highlightBg: 	rgba(7, 255, 127, 0.92)
+        highlightBg:     rgba(7, 255, 127, 0.92)
         highlightStroke: '#050106'
         treeView:
             labelColor: '#FD7E14'
@@ -46,13 +46,13 @@ treeView-beta
 │   ├── ID del requerimiento
 │   ├── Nombre del requerimiento
 │   ├── Fecha de inicio
-│   ├── Fecha de termino
+│   ├── Fecha de término
 │   └── Estado del requerimiento
 ├── Descripción del requerimiento
 │   └── Texto
-├── Resumen de la ejecución de las Pruebas
-│   ├── Enlace de la Figura
-│   └── Pie de la Figura
+├── Resumen de la ejecución de las pruebas
+│   ├── Enlace de la figura
+│   └── Pie de la figura
 ├── Incidentes
 │   ├── Sin incidentes
 │   └── Tabla de incidentes
@@ -74,7 +74,7 @@ treeView-beta
 
 # Informe de calidad
 
-Este es el informe que genera el software Seacinforme
+Este es el informe que genera el programa Seacinforme.
 ![Informe de calidad](images/informe_de_calidad.png)
 
 <br>
@@ -83,29 +83,29 @@ Este es el informe que genera el software Seacinforme
 
 ## Pantalla de inicio
 
-Haz clic en el ícono de la aplicación y visualiza la primera ventana:
+Haz clic en el ícono del programa y visualiza la primera ventana:
 
 ![Imagen de inicio](images/seacinforme_inicio.png)
 
-En la imagen, en el sector izquierdo, encontrarás las secciones con las cuales vas a interactuar. Si posicionas el mouse sobre los botones, estos cambiarán de color para indicar que estás en esa región. Haz clic en el nombre para ingresar a la sección.
+En la imagen, en el lado izquierdo encontrarás las secciones con las cuales vas a interactuar. Si colocas el cursor del ratón sobre los botones, estos cambian de color para indicar que son interactivos. Haz clic en el nombre para acceder a la sección.
 
 Así se ve el cambio de color.
 
 ![Imagen de inicio](images/boton_salir.png)
 
-Si quieres salir de la aplicación tienes dos opciones: una es presionar el botón salir y la otra es presionar la "x" de la ventana.
+Si quieres salir del programa  tienes dos opciones: una es hacer clic en el botón Salir y la otra en la X de la ventana.
 
-En los siguientes enlaces podrás visualizar las secciones.
+En los siguientes enlaces puedes acceder a las secciones.
 
-  - [Sección Encabezado](Encabezado)
-  - [Sección Descripción del requerimiento](Descripcion-requerimiento)
-  - [Sección Figura](Figura)
-  - [Sección Incidentes](Incidentes)
-  - [Sección Consideraciones generales](Consideraciones-generales)
-  - [Sección Responsables](Responsables)
-  - [Sección Solicitantes](Solicitantes)
-  - [Sección Planificación y evidencia](Planificacion-y-evidencia)
-  - [Sección Generar informe](Generar-informe)
+- [Sección Encabezado](Encabezado)
+- [Sección Descripción del requerimiento](Descripcion-requerimiento)
+- [Sección Figura](Figura)
+- [Sección Incidentes](Incidentes)
+- [Sección Consideraciones generales](Consideraciones-generales)
+- [Sección Responsables](Responsables)
+- [Sección Solicitantes](Solicitantes)
+- [Sección Planificación y evidencia](Planificacion-y-evidencia)
+- [Sección Generar informe](Generar-informe)
 
 
 <br>
