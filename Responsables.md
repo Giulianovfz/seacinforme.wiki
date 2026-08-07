@@ -37,7 +37,7 @@ Así queda el campo de responsables luego de agregar a una persona.
 ### Seleccionar selectivamente
 
 Para realizar una selección selectiva, debes realizar un clic en el primer responsable y los demas los selecciona con "Ctrl + clic". Ejemplo realiza clic en "Victor Jara" y luego presiona "Ctrl + clic" y selecciona a "Giuliano Viacava" el orden es indiferente.
-![Seleccionar 2 responsables](images/responsables/seccion_responsables_seleccionar_2_personas.png)
+![Seleccionar 2 responsables](images/responsables/seccion_responsables_seleccionar_seleccion.png)
 
 
 ### Seleccionar todo
@@ -53,21 +53,21 @@ Para realizar la selección a un conjunto de responsables debes establecer un no
 ## Utilizar responsables
 
 Si vas a seleccionar a un solo responsables debes realizar clic en el nombre.
-![Seleccionar persona](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
+![Seleccionar persona](images/responsables/seccion_responsables_seleccionar_1_persona.png)
 
 Presionar botón seleccionar responsables, luego de seleccionar nombre o nombres
 ![Botón seleccionar un responsable](images/responsables/seccion_responsables_boton_utilizar_1_persona.png)
 
 Se muestra un mensaje indicando "¿Añadirás al informe a {responsable_seleccionado}?". Al aceptar se agrega al informe la persona responsable seleccionada
-![Mensaje responsable seleccionado](images/responsables/seccion_responsables_seleccionando_1_persona.png)
+![Mensaje responsable seleccionado](images/responsables/seccion_responsables_utilizando_1_persona.png)
 
 ### Utilizar selectivamente de responsable
 
 Con los 2 responsables seleccionados
-![Botón Seleccionar 2 responsables](images/responsables/seccion_responsables_boton_utilizar_2_personas.png)
+![Botón Seleccionar 2 responsables](images/responsables/seccion_responsables_boton_utilizar_seleccion.png)
 
 Aparece el mensaje con los 2 nombres de los responsables.
-![Mensaje selecciona 2 responsables](images/responsables/seccion_responsables_seleccionando_2_personas.png)
+![Mensaje selecciona 2 responsables](images/responsables/seccion_responsables_utilizando_seleccion.png)
 
 
 ### Utilizar todos los responsables
@@ -76,20 +76,20 @@ Con todos los responsables seleccionado, presiona el botón seleccionar responsa
 ![Botón seleccionar todos los responsables](images/responsables/seccion_responsables_boton_utilizar_todo.png)
 
 Aparecera el mensaje con todos los responsables seleccionados.
-![Mensaje selecciona todos los responsables](images/responsables/seccion_responsables_seleccionando_todo.png)
+![Mensaje selecciona todos los responsables](images/responsables/seccion_responsables_utilizando_todo.png)
 
 
 ### Utilizar un conjunto de responsables
 
 ![Botón utilizar responsables](images/responsables/seccion_responsables_boton_utilizar_conjunto.png)
 
-![Mensaje conjunto de responsables](images/responsables/seccion_responsables_seleccionando_conjunto.png)
+![Mensaje conjunto de responsables](images/responsables/seccion_responsables_utilizando_conjunto.png)
 
 
 ## Eliminar responsables
 
 Selecciona el responsable a eliminar.
-![Seleccionar responsables](images/responsables/seccion_responsables_seleccionar_1_persona_u.png)
+![Seleccionar responsables](images/responsables/seccion_responsables_seleccionar_1_persona.png)
 
 Presiona el botón eliminar.
 ![Botón eliminar responsables](images/responsables/seccion_responsables_boton_eliminar.png)
@@ -103,9 +103,9 @@ Luego de eliminar al único responsable agregado.
 ### Eliminar selectivamente de responsable
 
 Luego de seleccionar selectivamente a los responsables, se inicia el proceso de eliminación.
-![Botón eliminar selectivamente](images/responsables/seccion_responsables_boton_eliminar_2_personas_seleccion.png)
+![Botón eliminar selectivamente](images/responsables/seccion_responsables_boton_eliminar_seleccion.png)
 
-![Mensaje eliminar selectivamente](images/responsables/seccion_responsables_eliminando_2_personas_seleccion.png)
+![Mensaje eliminar selectivamente](images/responsables/seccion_responsables_eliminando_seleccion.png)
 
 ### Eliminar todos los responsables
 
@@ -118,6 +118,6 @@ Luego de seleccionar todos los responsables, se inicia el proceso de eliminació
 ### Eliminar conjunto de responsables
 
 Luego de seleccionar un conjunto de responsables, se inicia el proceso de eliminación.
-![Botón eliminar 2 responsables](images/responsables/seccion_responsables_boton_eliminar_2_personas_conjunto.png)
+![Botón eliminar 2 responsables](images/responsables/seccion_responsables_boton_eliminar_conjunto.png)
 
-![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_2_personas_conjunto.png)
+![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_conjunto.png)
