@@ -1,34 +1,46 @@
 # Sección generar informe
 
-Está sección el informe base (plantilla o template) es completado con todos los datos ingresados por el usuario.
+En esta sección, el informe base (plantilla o template) se completa con todos los datos ingresados por el usuario.
 
-## Incio de sección
+## Inicio de sección
 
-![](images/generar%20informe/seccion_generar.png)
+![Pantalla de inicio](images/generar%20informe/seccion_generar.png)
 
 ## Guardar
 
+Al hacer clic en el botón "Guardar Archivo", verás un cuadro de diálogo de búsqueda de archivos, esto te permite elegir la ruta que estimes conveniente para guardar el archivo generado por el programa.
+
 ![Botón guardar archivo](images/generar%20informe/seccion_generar_boton_guardar.png)
 
-![Cuadro de dialogo de archivo](images/generar%20informe/seccion_generar_ubicacion_guardar.png)
+Busca el directorio o carpeta en la que vas a guardar el archivo.
+
+![Cuadro de diálogo de archivo](images/generar%20informe/seccion_generar_ubicacion_guardar.png)
+
+Se mostrará la ruta del directorio o carpeta en la cual guardaste el archivo.
 
 ![Mensaje indicando la ruta del archivo](images/generar%20informe/seccion_generar_guardando.png)
+
+La estructura del informe con los datos ingresados se muestra en el cuadro de texto en lenguaje HTML.
 
 ![Muestra el informe](images/generar%20informe/seccion_generar_guardado.png)
 
 
 ## Abrir en el navegador
 
-Al presionar el botón, se abrirá en el navegador que tenga predeterminado el usuario en su computador
+Al presionar el botón "Abrir en navegador", el archivo recién generado se abrirá en el navegador que el usuario tenga configurado por defecto en su computador.
+
 ![Botón abrir en navegador](images/generar%20informe/seccion_generar_boton_abrir_navegador.png)
 
-Visualizando el informe en el navegador puedes verificar que no existán errores en los datos ingresado, si existe los puedes modificar. Para ello no puedes cerrar el programa, si lo cierra debes ingresar todos los datos nuevamente.
+Al visualizar el informe en el navegador, puedes verificar que no existan errores en los datos ingresados; si existen, puedes modificarlos. No cierres el programa, ya que si lo cierras deberás ingresar todos los datos nuevamente.
+
 ![Visualizar archivo](images/generar%20informe/seccion_generar_visualizar_archivo_navegador.png)
 
 ## Copiar en portapapeles
 
-Luego de Visualizar y corroborar que todos los datos fueron ingresados correctamente, puede copiar en el portapeles todo el código html y enviarlo por correo
+Luego de visualizar y corroborar que todos los datos fueron ingresados correctamente, puedes copiar en el portapapeles todo el código HTML y enviarlo por correo.
+
 ![Botón copiar en portapapeles](images/generar%20informe/seccion_generar_boton_copiar_portapapeles.png)
 
-Una vez copiado te mostrar un mensaje indicando esta acción.
+Una vez copiado se te mostrará un mensaje indicando que la acción se realizó correctamente.
+
 ![Mensaje copiar en portapapeles](images/generar%20informe/seccion_generar_copiando.png)
