@@ -1,8 +1,10 @@
 # Sección Solicitantes
 
+En esta sección del programa, puedes agregar, seleccionar y utilizar o eliminar solicitantes que se encuentren ingresados a la base de datos. Al seleccionar y utilizar uno o más responsables, estos se agregarán al informe y se visualizarán en una lista no ordenada.
+
 # Sección solicitantes en el informe
 
-Esta sección se encuentra en el informe, en la sección "Personas involucradas". La sección de solicitantes siempre genera una lista desde 1 hasta todos los elementos que sean necesarios. Los solicitantes tienen orden alfabético (ascendente A → Z) que aplica únicamente al nombre, tanto en el informe como en la vista de solicitantes.
+Esta sección se encuentra en el informe, en la sección "Personas involucradas". La sección de solicitantes siempre genera una lista desde uno hasta todos los responsables existentes. Los solicitantes se ordenan alfabéticamente (ascendente A → Z), que aplica únicamente al nombre, tanto en el informe como en la vista de solicitantes.
 
 ![Informe de calidad sección solicitantes](images/informe_calidad_personas.png)
 
@@ -10,34 +12,36 @@ Esta sección se encuentra en el informe, en la sección "Personas involucradas"
 
 ## Inicio de la sección
 
-Al ingresar a la sección esta es la primera pantalla que verás.
+Al acceder a la sección, esta es la primera pantalla que verás.
+
 ![inicio sección](images/solicitantes/seccion_solicitantes.png)
 
 ## Agregar solicitantes
 
-Botón "+ Agregar Solicitantes".
+Presiona el botón "+ Agregar Solicitantes".
 
 ![botón agregar solicitantes](images/solicitantes/seccion_solicitantes_boton_agregar.png)
 
 ![ventana Ingresar Solicitantes](images/solicitantes/seccion_solicitantes_ingresar_persona_vacio.png)
 
-Luego de presionar el botón, visualizamos la ventana emergente "Ingresar Solicitantes".
+Luego de presionar el botón, verás la ventana emergente "Ingresar Solicitantes".
 
 ![ventana Ingresar Solicitantes, ingresando datos](images/solicitantes/seccion_solicitantes_ingresar_persona.png)
 
-Se presiona el botón "Guardar" para que la persona sea ingresada a la base de datos.
+Haz clic en el botón "Guardar" para que el solicitante sea ingresado a la base de datos.
 
 ![botón guardar de Ingresar Solicitantes](images/solicitantes/seccion_solicitantes_ingresar_persona_guardar.png)
 
-Al presionar el botón "Aceptar", la persona estará guardada en la base de datos.
+Haz clic en el botón 'Aceptar' para que la persona quede guardada en la base de datos.
 
 ![Mensaje de Ingresar Solicitantes](images/solicitantes/seccion_solicitantes_guardando_persona.png)
 
-Luego de guardar el ingreso de una persona, podemos ver el nombre de la persona ingresada detrás de la ventana emergente. Mientras la ventana siga activa puedes seguir ingresando personas si es necesario; si no, puedes cerrarla.
+Luego de guardar el ingreso de un solicitantes, puedes ver el nombre de la persona ingresada detrás de la ventana emergente. Mientras la ventana siga activa, puedes seguir ingresando personas si es necesario; si no, puedes cerrarla.
 
 ![Guardando Solicitantes](images/solicitantes/seccion_solicitantes_ingresando.png)
 
 Así queda el campo de solicitantes luego de agregar una persona.
+
 ![Persona agregada](images/solicitantes/seccion_solicitantes_1_persona.png)
 
 ## Seleccionar solicitantes
@@ -51,13 +55,13 @@ Para realizar una selección selectiva, debes hacer un clic en el primer solicit
 
 ### Seleccionar todo
 
-Para realizar la selección de todos los nombres que existen en solicitantes debes definir un nombre para el inicio y fin. Debes hacer clic en el nombre de inicio y luego presionar "Shift + clic" en el nombre que estableciste como fin. Ejemplo: inicio="Baldomero Lillo" hacer clic; fin="Violeta Parra", presionar "Shift + clic" y así se seleccionan todos los nombres. También puedes invertir el inicio y el fin obteniendo el mismo resultado.
+Para realizar la selección de todos los nombres que existen en solicitantes debes definir un nombre para el inicio y el término. Debes hacer clic en el nombre de inicio y luego presionar "Shift + clic" en el nombre que estableciste como término. Ejemplo: haz clic en el nombre de inicio, "Baldomero Lillo", y presiona "Shift + clic" en el nombre de término, "Violeta Parra", y así se seleccionan todos los nombres. También puedes invertir el inicio y el término obteniendo el mismo resultado.
 
 ![Seleccionando todos los nombres](images/solicitantes/seccion_solicitantes_seleccionar_todo.png)
 
 ### Seleccionar conjunto
 
-Para realizar la selección a un conjunto de solicitantes debes establecer un nombre de inicio y un nombre de término. Selecciona con un clic el nombre de inicio y con "Shift + clic" el nombre de término. Ejemplo: inicio="Baldomero Lillo"; término="Gladys Marín".
+Para realizar la selección de un conjunto de solicitantes debes establecer un nombre de inicio y un nombre de término. Selecciona con un clic el nombre de inicio y con "Shift + clic" el nombre de término. Ejemplo: inicio="Baldomero Lillo"; término="Gladys Marín".
 
 ![Seleccionar conjunto](images/solicitantes/seccion_solicitantes_seleccionar_conjunto.png)
 
@@ -67,15 +71,15 @@ Si vas a seleccionar a un solo solicitante debes hacer clic en el nombre.
 
 ![Seleccionar persona](images/solicitantes/seccion_solicitantes_seleccionar_1_persona.png)
 
-Presiona el botón "Utilizar Solicitantes", luego de seleccionar nombre o nombres.
+Presiona el botón "Utilizar Solicitantes", luego de seleccionar uno o más nombres.
 
 ![Botón seleccionar un solicitantes](images/solicitantes/seccion_solicitantes_boton_utilizar_1_persona.png)
 
-Se muestra un mensaje indicando "¿Añadirás al informe a {solicitantes_seleccionado}?". Al aceptar se agrega al informe la persona solicitante seleccionada.
+Verás un mensaje indicando "¿Añadirás al informe a {solicitantes_seleccionado}?". Al aceptar, se agregará el solicitante al informe.
 
 ![Mensaje solicitantes seleccionado](images/solicitantes/seccion_solicitantes_utilizando_1_persona.png)
 
-### Utilizar selectivamente de solicitantes
+### Utilizar solicitantes de forma selectiva
 
 Con los 3 solicitantes seleccionados.
 
@@ -114,7 +118,7 @@ Presiona el botón "Eliminar Solicitantes".
 
 ![Botón eliminar solicitantes](images/solicitantes/seccion_solicitantes_boton_eliminar.png)
 
-Visualizarás el mensaje "¿Está seguro que quieres eliminar el registro {solicitantes_seleccionado}?", presiona el botón "Aceptar" para eliminarlo definitivamente.
+Visualizarás el mensaje "¿Está seguro que quieres eliminar el registro {solicitantes_seleccionado}?", haz clic en el botón "Aceptar" para eliminarlo definitivamente.
 
 ![Mensaje eliminando solicitantes](images/solicitantes/seccion_solicitantes_eliminando_1_persona.png)
 
@@ -122,9 +126,9 @@ Luego de eliminar al único solicitante agregado.
 
 ![Sin solicitantes](images/solicitantes/seccion_solicitantes.png)
 
-### Eliminar selectivamente de solicitantes
+### Eliminar solicitantes de forma selectiva
 
-Luego de seleccionar selectivamente a los solicitantes, se inicia el proceso de eliminación.
+Luego de seleccionar solicitantes de forma selectiva, se inicia el proceso de eliminación.
 
 ![Botón eliminar selectivamente](images/solicitantes/seccion_solicitantes_boton_eliminar_3_personas_seleccion.png)
 
