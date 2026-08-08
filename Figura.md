@@ -4,10 +4,12 @@ La sección figura del software corresponde a Resumen de la ejecución de las pr
 
 ## Sección Figura en el informe
 
-Ejemplo 1, ingreso de una figura 
+Ejemplo 1, ingreso de una figura.
+
 ![Informe de calidad sección figura](images/figura/informe_calidad_1_figura.png)
 
-Ejemplo 2, ingreso de dos figuras
+Ejemplo 2, ingreso de dos figuras.
+
 ![Informe de calidad sección figura](images/figura/informe_calidad_2_figuras.png)
 
 # Sección Figura en Seacinforme

@@ -31,9 +31,11 @@ Al presionar el botón Estructura de formato podrás ver las combinaciones que p
 A continuación se muestran dos ejemplos de textos ingresados al campo de texto, si quieres realizar otras combinaciones debes revisar la estructura de formato.
 
 Ingreso de datos al campo de texto, ejemplo 1
+
 ![Sección descripción requerimiento ingreso texto1](images/descripcion%20requerimiento/seccion_descripcion_ingreso_texto1.png)
 
 Ingreso de datos al campo de texto, ejemplo 2
+
 ![Sección descripción requerimiento ingreso texto2](images/descripcion%20requerimiento/seccion_descripcion_ingreso_texto2.png)
 
 ## Utilizar descripción
