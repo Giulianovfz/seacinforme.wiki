@@ -1,35 +1,40 @@
 # Sección Consideraciones generales
 
-En esta sección tienes dos procesos, el primero es Sin consideraciones este agregara una lista con un elemento indicando "Sin consideraciones detectadas" y el segundo debes ingresar texto que debe estar estructurado según un formato establecido.
+En esta sección tienes dos opciones: la primera es "Sin Consideraciones", que agregará una lista con un elemento indicando "Sin consideraciones detectadas" y la segunda consiste en ingresar texto estructurado según un formato establecido.
 
-## En el informe
+## Sección Consideraciones generales en el informe
 
-Ejemplo 1, se produce presionando el botón sin consideraciones, y el informe se vera el mensaje "Sin consideraciones detectadas"
+Ejemplo 1: se produce presionando el botón "Sin Consideraciones", y en el informe se verá el mensaje "Sin consideraciones detectadas".
+
 ![Informe de calidad sección consideraciones](images/consideraciones%20generales/informe_calidad_sin_consideraciones.png)
 
-Ejemplo 2, ingresado una estructura de texto
+Ejemplo 2: ingresando estructura de texto, lista no ordenada con hipervínculos.
+
 ![Informe de calidad sección consideraciones](images/consideraciones%20generales/informe_calidad_consideraciones_lista.png)
 
-Ejemplo 3, ingresando otra estructura de texto
+Ejemplo 3: ingresando estructura de texto, párrafo + lista no ordenada con hipervínculos.
+
 ![Informe de calidad sección consideraciones](images/consideraciones%20generales/informe_calidad_consideraciones_parrafo_lista.png)
 
-# Seacinforme consideraciones generales
+# Sección Consideraciones generales en Seacinforme
 
-## Incio de la sección
+## Inicio de la sección
 
 ![inicio sección](images/consideraciones%20generales/seccion_consideraciones.png)
 
 ## Sin Consideraciones
 
-Si presionas el botón sin consideraciones
+Presiona el botón "Sin Consideraciones".
+
 ![botón sin consideraciones](images/consideraciones%20generales/seccion_consideraciones_boton_sin_consideraciones.png)
 
-Aparecera en la pantalla el mensaje indicando "Sin consideraciones detectadas".
+Aparecerá en la pantalla el mensaje indicando "Sin consideraciones detectadas".
+
 ![Presionar botón sin consideraciones](images/consideraciones%20generales/seccion_consideraciones_sin_consideraciones.png)
 
 ## Estructura del formato
 
-Al presionar el botón estructura de formato podrás visualizar las combinaciones que puedes crear para el texto, cuenta con ejemplos incluidos, para que no sea necesario memorizar el formato y siempre que tengas dudas lo puedes presionar.
+Al presionar el botón "Estructura de formato" podrás visualizar las combinaciones que puedes crear. Cuenta con ejemplos incluidos para que no sea necesario memorizar el formato; siempre que tengas dudas, puedes presionarlo.
 
 ![Sección Consideraciones generales estructura](images/consideraciones%20generales/seccion_consideraciones_boton_estructura_formato.png)
 
@@ -37,13 +42,15 @@ Al presionar el botón estructura de formato podrás visualizar las combinacione
 
 ## Ingresando datos al campo de texto
 
-Acontinuación se muestran 2 ejemplo de textos ingresados al campo de texto, si quieres realizar otras combinaciones debes revisar la estructura de formato.
+A continuación se muestran dos ejemplos de textos ingresados al campo de texto. Si quieres realizar otras combinaciones, debes revisar la estructura de formato.
 
-Ingreso de datos al campo de texto, ejemplo 1
+Ejemplo 1: párrafo + lista no ordenada con hipervínculos.
+
 ![Sección Consideraciones generales ingreso texto1](images/consideraciones%20generales/seccion_consideraciones_ingresando_texto1.jpg)
 
-Ingreso de datos al campo de texto, ejemplo 2
-![Sección Consideraciones generales ingreso texto1](images/consideraciones%20generales/seccion_consideraciones_ingresando_texto2.jpg)
+Ejemplo 2: lista no ordenada con hipervínculos.
+
+![Sección Consideraciones generales ingreso texto2](images/consideraciones%20generales/seccion_consideraciones_ingresando_texto2.jpg)
 
 ## Utilizar Consideraciones
 
@@ -53,20 +60,22 @@ Ingreso de datos al campo de texto, ejemplo 2
 
 ## Eliminar Consideraciones
 
-El botón eliminar tiene dos funcionalidades, la primera es eliminar el registro de datos ingresado al informe y la segunda limpia el campo de texto si necesitas eliminar todo el texto.
+El botón "Eliminar Consideraciones" tiene dos funcionalidades: la primera elimina el registro de datos ingresado al informe; la segunda limpia el campo de texto.
 
 ### Eliminar registros existentes
 
-botón eliminar consideraciones
+Presiona el botón "Eliminar Consideraciones".
+
 ![Sección Consideraciones generales eliminar](images/consideraciones%20generales/seccion_consideraciones_boton_eliminar.png)
 
 ![Sección Consideraciones generales eliminando](images/consideraciones%20generales/seccion_consideraciones_eliminando_u.png)
 
 ### Limpiar el campo de texto
 
-Presiona el botón eliminar consideraciones, para limpiar el campo de texto y poder escribir un nuevo texto
+Presiona el botón "Eliminar Consideraciones" para limpiar el campo de texto y poder escribir un nuevo texto.
+
 ![Sección Consideraciones generales eliminar](images/consideraciones%20generales/seccion_consideraciones_boton_eliminar_limpiar.png)
 
-Luego de presionar el botón, mostrara el mensaje "Se limpia el campo de texto, para ingresar nuevos datos de consideraciones generales", al aceptar se limpia el campo y puesdes ingresar texto nuevamente.
-![Sección Consideraciones generales eliminando](images/consideraciones%20generales/seccion_consideraciones_limpiando_campo.png)
+Luego de presionar el botón el programa mostrará el mensaje "Se limpia el campo de texto, para ingresar nuevos datos de consideraciones generales". Al aceptar, se limpia el campo y puedes ingresar texto nuevamente.
 
+![Sección Consideraciones generales eliminando](images/consideraciones%20generales/seccion_consideraciones_limpiando_campo.png)
