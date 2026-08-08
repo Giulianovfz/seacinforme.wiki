@@ -75,6 +75,7 @@ treeView-beta
 # Informe de calidad
 
 Este es el informe que genera el programa Seacinforme.
+
 ![Informe de calidad](images/informe_de_calidad.png)
 
 <br>
