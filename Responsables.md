@@ -151,9 +151,9 @@ Luego de seleccionar un conjunto de responsables, se inicia el proceso de elimin
 
 ![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_conjunto.png)
 
-<table width="100%">
+<table width="1000">
   <tr>
-    <td align="left"><a href="Consideraciones-generales.md">← Anterior</a></td>
-    <td align="right"><a href="Solicitantes.md">Siguiente →</a></td>
+    <td width="500" align="left"><a href="Consideraciones-generales.md">← Anterior</a></td>
+    <td width="500" align="right"><a href="Solicitantes.md">Siguiente →</a></td>
   </tr>
 </table>
