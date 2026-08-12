@@ -153,10 +153,7 @@ Luego de seleccionar un conjunto de responsables, se inicia el proceso de elimin
 
 <table>
   <tr>
-    <td><a href="Consideraciones-generales.md">← Anterior</a></td>
-    <td align="right"><a href="Solicitantes.md">Siguiente →</a></td>
+    <td width="50%"><a href="Consideraciones-generales.md">← Anterior</a></td>
+    <td width="50%" align="right"><a href="Solicitantes.md">Siguiente →</a></td>
   </tr>
 </table>
-
-| [← Anterior](Consideraciones-generales.md) |     |     | [Siguiente →](Solicitantes.md) |
-| :----------------------------------------- | :-: | :-: | -----------------------------: |
