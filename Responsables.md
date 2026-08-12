@@ -150,3 +150,13 @@ Luego de seleccionar un conjunto de responsables, se inicia el proceso de elimin
 ![Botón eliminar 2 responsables](images/responsables/seccion_responsables_boton_eliminar_conjunto.png)
 
 ![Mensaje eliminar 2 responsables](images/responsables/seccion_responsables_eliminando_conjunto.png)
+
+<table>
+  <tr>
+    <td><a href="Consideraciones-generales.md">← Anterior</a></td>
+    <td align="right"><a href="Solicitantes.md">Siguiente →</a></td>
+  </tr>
+</table>
+
+| [← Anterior](Consideraciones-generales.md) |     |     | [Siguiente →](Solicitantes.md) |
+| :----------------------------------------- | :-: | :-: | -----------------------------: |
