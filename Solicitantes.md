@@ -150,3 +150,15 @@ Luego de seleccionar un conjunto de solicitantes, se inicia el proceso de elimin
 ![Botón eliminar 3 solicitantes](images/solicitantes/seccion_solicitantes_boton_eliminar_3_personas_conjunto.png)
 
 ![Mensaje eliminar 3 solicitantes](images/solicitantes/seccion_solicitantes_eliminando_3_personas_conjunto.png)
+
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Responsables</p></td>
+    <td width="500" align="right"><p>Planificación y evidencia</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Responsables.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Planificacion-y-evidencia.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

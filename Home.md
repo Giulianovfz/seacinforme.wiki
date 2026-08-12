@@ -109,5 +109,13 @@ En los siguientes enlaces puedes acceder a las secciones.
 - [Sección Generar informe](Generar-informe)
 
 
-<br>
-<br>
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p></p></td>
+    <td width="500" align="right"><p>Encabezado</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left"></td>
+    <td width="500" align="right"><a href="Encabezado.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

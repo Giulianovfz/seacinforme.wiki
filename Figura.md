@@ -70,3 +70,14 @@ Al ver el mensaje de figuras eliminadas, puedes agregar nuevas figuras al inform
 
 ![mensaje Eliminar](images/figura/seccion_figura_eliminando.png)
 
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Descripción del requrimiento</p></td>
+    <td width="500" align="right"><p>Incidentes</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Descripcion-requerimiento.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Incidentes.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

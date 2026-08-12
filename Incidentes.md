@@ -129,3 +129,15 @@ Todos los incidentes que están cargados, descontando los eliminados, se agregar
 Se muestra el mensaje "Se agregaron todos los incidentes al informe". No se limpia la pantalla con los incidentes para que puedas verificarlos. Al realizar el cambio de sección, se eliminan todos los incidentes de la pantalla.
 
 ![Utilizando incidentes](images/incidentes/seccion_incidentes_utilizando.png)
+
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Figura</p></td>
+    <td width="500" align="right"><p>Consideraciones generales</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Figura.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Consideraciones-generales.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

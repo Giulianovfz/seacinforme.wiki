@@ -79,3 +79,15 @@ Presiona el botón "Eliminar Consideraciones" para limpiar el campo de texto y p
 Luego de presionar el botón el programa mostrará el mensaje "Se limpia el campo de texto, para ingresar nuevos datos de consideraciones generales". Al aceptar, se limpia el campo y puedes ingresar texto nuevamente.
 
 ![Sección Consideraciones generales eliminando](images/consideraciones%20generales/seccion_consideraciones_limpiando_campo.png)
+
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Incidentes</p></td>
+    <td width="500" align="right"><p>Responsables</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Incidentes.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Responsables.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

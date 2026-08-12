@@ -56,3 +56,14 @@ Si ingresaste un texto y te diste cuenta de que no era el correcto, presiona el 
 
 ![Sección descripción requerimiento eliminando](images/descripcion%20requerimiento/seccion_descripcion_eliminando.png)
 
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Encabezado</p></td>
+    <td width="500" align="right"><p>Figura</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Encabezado.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Figura.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

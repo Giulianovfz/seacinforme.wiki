@@ -28,3 +28,15 @@ Presiona el botón "Guardar" para que estos sean añadidos al informe.
 Al finalizar, verá el mensaje "Enlaces guardados correctamente".
 
 ![Mensaje planificación y evidencia](images/planificacion%20y%20evidencia/seccion_planificacion_guardando.png)
+
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Solicitantes</p></td>
+    <td width="500" align="right"><p>Generar informe</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Solicitantes.md">Anterior</a></td>
+    <td width="500" align="right"><a href="Generar-informe.md">Siguiente</a> ❯</td>
+  </tr>
+</table>

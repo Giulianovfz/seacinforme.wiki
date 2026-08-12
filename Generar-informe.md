@@ -44,3 +44,13 @@ Luego de visualizar y corroborar que todos los datos fueron ingresados correctam
 Una vez copiado se te mostrará un mensaje indicando que la acción se realizó correctamente.
 
 ![Mensaje copiar en portapapeles](images/generar%20informe/seccion_generar_copiando.png)
+
+
+<table width="1000">
+  <tr>
+    <td width="500" align="left"><p>Planificación y evidencia</p></td>
+  </tr>
+  <tr>
+    <td width="500" align="left">❮ <a href="Planificacion-y-evidencia.md">Anterior</a></td>
+  </tr>
+</table>
