@@ -69,7 +69,7 @@ Si necesitas modificar los datos que ingresaste, debes presionar el botón Modif
     <td width="500" align="right"><p>Descripción del requerimiento</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Home.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Descripcion-requerimiento.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Home">Anterior</a></td>
+    <td width="500" align="right"><a href="Descripcion-requerimiento">Siguiente</a> ❯</td>
   </tr>
 </table>

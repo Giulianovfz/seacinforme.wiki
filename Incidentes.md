@@ -137,7 +137,7 @@ Se muestra el mensaje "Se agregaron todos los incidentes al informe". No se limp
     <td width="500" align="right"><p>Consideraciones generales</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Figura.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Consideraciones-generales.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Figura">Anterior</a></td>
+    <td width="500" align="right"><a href="Consideraciones-generales">Siguiente</a> ❯</td>
   </tr>
 </table>

@@ -63,7 +63,7 @@ Si ingresaste un texto y te diste cuenta de que no era el correcto, presiona el 
     <td width="500" align="right"><p>Figura</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Encabezado.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Figura.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Encabezado">Anterior</a></td>
+    <td width="500" align="right"><a href="Figura">Siguiente</a> ❯</td>
   </tr>
 </table>

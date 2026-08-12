@@ -158,7 +158,7 @@ Luego de seleccionar un conjunto de solicitantes, se inicia el proceso de elimin
     <td width="500" align="right"><p>Planificación y evidencia</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Responsables.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Planificacion-y-evidencia.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Responsables">Anterior</a></td>
+    <td width="500" align="right"><a href="Planificacion-y-evidencia">Siguiente</a> ❯</td>
   </tr>
 </table>

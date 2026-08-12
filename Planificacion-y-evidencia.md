@@ -36,7 +36,7 @@ Al finalizar, verá el mensaje "Enlaces guardados correctamente".
     <td width="500" align="right"><p>Generar informe</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Solicitantes.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Generar-informe.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Solicitantes">Anterior</a></td>
+    <td width="500" align="right"><a href="Generar-informe">Siguiente</a> ❯</td>
   </tr>
 </table>

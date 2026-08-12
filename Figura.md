@@ -77,7 +77,7 @@ Al ver el mensaje de figuras eliminadas, puedes agregar nuevas figuras al inform
     <td width="500" align="right"><p>Incidentes</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Descripcion-requerimiento.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Incidentes.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Descripcion-requerimiento">Anterior</a></td>
+    <td width="500" align="right"><a href="Incidentes">Siguiente</a> ❯</td>
   </tr>
 </table>

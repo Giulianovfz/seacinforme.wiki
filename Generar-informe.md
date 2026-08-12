@@ -51,6 +51,6 @@ Una vez copiado se te mostrará un mensaje indicando que la acción se realizó 
     <td width="500" align="left"><p>Planificación y evidencia</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Planificacion-y-evidencia.md">Anterior</a></td>
+    <td width="500" align="left">❮ <a href="Planificacion-y-evidencia">Anterior</a></td>
   </tr>
 </table>

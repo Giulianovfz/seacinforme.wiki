@@ -116,6 +116,6 @@ En los siguientes enlaces puedes acceder a las secciones.
   </tr>
   <tr>
     <td width="500" align="left"></td>
-    <td width="500" align="right"><a href="Encabezado.md">Siguiente</a> ❯</td>
+    <td width="500" align="right"><a href="Encabezado">Siguiente</a> ❯</td>
   </tr>
 </table>

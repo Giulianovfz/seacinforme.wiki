@@ -87,7 +87,7 @@ Luego de presionar el botón el programa mostrará el mensaje "Se limpia el camp
     <td width="500" align="right"><p>Responsables</p></td>
   </tr>
   <tr>
-    <td width="500" align="left">❮ <a href="Incidentes.md">Anterior</a></td>
-    <td width="500" align="right"><a href="Responsables.md">Siguiente</a> ❯</td>
+    <td width="500" align="left">❮ <a href="Incidentes">Anterior</a></td>
+    <td width="500" align="right"><a href="Responsables">Siguiente</a> ❯</td>
   </tr>
 </table>
