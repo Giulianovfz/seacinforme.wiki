@@ -82,7 +82,7 @@ Ejemplo 1
 
 Ejemplo 2
 
-![Informe de calidad](images/informe_de_calidad_v1.png)
+![Informe de calidad](images/informe_de_calidad_v2.png)
 
 <br>
 
