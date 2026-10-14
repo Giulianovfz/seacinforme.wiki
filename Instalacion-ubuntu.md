@@ -3,7 +3,7 @@
 Descarga el paquete `.deb` e instálalo con el centro de aplicaciones o software de Ubuntu, o desde una terminal ingresando el siguiente comando:
 
 ```bash
-sudo dpkg -i seacinforme-0.1.0_amd64.deb
+sudo dpkg -i seacinforme-0.1.1.deb
 ```
 
 ## Desinstalación
