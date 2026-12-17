@@ -1,4 +1,4 @@
-# Seacinforme v0.1.0 - Manual de uso
+# Seacinforme v0.2.0 - Manual de uso
 
 # ¿Qué es Seacinforme?
 Seacinforme es un programa de escritorio que permite crear informes en HTML. La estructura del informe está fijada y no se puede modificar, pero, al tratarse de un archivo HTML, puedes editarlo con el editor de texto de tu preferencia.
@@ -78,11 +78,11 @@ Estos son ejmplos del informe que genera el programa Seacinforme.
 
 Ejemplo 1
 
-![Informe de calidad](images/informe_de_calidad_v1.png)
+![Informe de calidad](images/v0.1.0_v0.1.1/informe_de_calidad_v1.png)
 
 Ejemplo 2
 
-![Informe de calidad](images/informe_de_calidad_v2.png)
+![Informe de calidad](images/v0.1.0_v0.1.1/informe_de_calidad_v2.png)
 
 <br>
 
@@ -92,13 +92,13 @@ Ejemplo 2
 
 Haz clic en el ícono del programa y visualiza la primera ventana:
 
-![Imagen de inicio](images/seacinforme_inicio.png)
+![Imagen de inicio](images/v0.2.0/seacinforme_inicio.png)
 
 En la imagen, en el lado izquierdo encontrarás las secciones con las cuales vas a interactuar. Si colocas el cursor del ratón sobre los botones, estos cambian de color para indicar que son interactivos. Haz clic en el nombre para acceder a la sección.
 
 Así se ve el cambio de color.
 
-![Imagen de inicio](images/boton_salir.png)
+![Imagen de inicio](images/v0.2.0/boton_salir.png)
 
 Si quieres salir del programa  tienes dos opciones: una es hacer clic en el botón Salir y la otra en la X de la ventana.
 
