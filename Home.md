@@ -78,11 +78,11 @@ Estos son ejmplos del informe que genera el programa Seacinforme.
 
 Ejemplo 1
 
-![Informe de calidad](images/v0.1.0_v0.1.1/informe_de_calidad_v1.png)
+![Informe de calidad](images/v0.2.0/informe_de_calidad_v1.png)
 
 Ejemplo 2
 
-![Informe de calidad](images/v0.1.0_v0.1.1/informe_de_calidad_v2.png)
+![Informe de calidad](images/v0.2.0/informe_de_calidad_v2.png)
 
 <br>
 
