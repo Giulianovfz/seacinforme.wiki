@@ -45,6 +45,116 @@ Una vez copiado se te mostrará un mensaje indicando que la acción se realizó 
 
 ![Mensaje copiar en portapapeles](images/v0.2.0/generar%20informe/seccion_generar_copiando.png)
 
+## Configuraciones de informes
+
+Las configuraciones de informes son archivos JSON que guardan los colores y textos para los informes de Seacinforme. En cada configuración, `colores_informe` define los colores del informe y `texto_informe` los textos de secciones, botones, columnas y pie de página.
+
+### Acciones sobre las configuraciones
+
+- **Nuevo archivo**: crea un archivo JSON con la estructura de configuración. Si el combobox está en estado "Selecciona una", se guarda con la estructura vacía y el nombre predeterminado `configurar_informe.json`; si hay una configuración seleccionada, como "predeterminada", se guarda una copia con sus valores.
+- **Guardar**: guarda los cambios de la configuración seleccionada; si quedan campos vacíos, estos se completan con los valores de la configuración predeterminada.
+- **Utilizar**: establece la configuración seleccionada para utilizarla en el informe.
+- **Importar**: agrega a la lista de configuraciones un archivo JSON que ya esté configurado.
+- **Exportar**: si no hay una configuración seleccionada, guarda la estructura vacía como un archivo nuevo; si hay una configuración seleccionada, guarda una copia con sus valores configurados.
+- **Eliminar**: elimina la configuración seleccionada de la lista; la configuración "predeterminada" no se puede eliminar.
+
+### Estructura del JSON
+
+```json
+{
+    "colores_informe": {
+        "bg_informe": "",
+        "bg_titulo_div": "",
+        "fg_titulo_div": "",
+        "bg_div_seccion": "",
+        "fg_subtitulo_div": "",
+        "fg_vineta": "",
+        "fg_texto": "",
+        "fg_progreso": "",
+        "bg_progreso": "",
+        "fg_rechazado": "",
+        "bg_rechazado": "",
+        "fg_aprobado": "",
+        "bg_aprobado": "",
+        "fg_pie_figura": "",
+        "bg_titulo_tabla": "",
+        "fg_titulo_tabla": "",
+        "bordes_titulo_tabla": "",
+        "bordes_tabla": "",
+        "fg_botones": "",
+        "bg_botones": "",
+        "bordes_botones": "",
+        "fg_pie_pagina": "",
+        "bg_gradiente": ""
+    },
+    "texto_informe": {
+        "segunda_seccion": "",
+        "tercera_seccion": "",
+        "cuarta_seccion": "",
+        "sin_incidentes": "",
+        "columnas_tabla": [
+            "TC",
+            "Descripción",
+            "Asignado",
+            "Estado"
+        ],
+        "quinta_seccion": "",
+        "sexta_seccion": "",
+        "subtitulo1_sexta_seccion": "",
+        "subtitulo2_sexta_seccion": "",
+        "septima_seccion": "",
+        "primer_boton": "",
+        "segundo_boton": "",
+        "pie_pagina": ""
+    }
+}
+```
+
+Los campos con valor vacío son los que se configuran. El campo `columnas_tabla` contiene los encabezados iniciales de la tabla de incidentes.
+
+### Mapa completo del informe
+
+![Mapa completo de claves del informe](images/v0.2.0/esquema-completo-informe.png)
+
+### Campos de color (`colores_informe`)
+
+En la tabla, `✅` indica que el campo admite ese formato y `❌` que no:
+
+- Campos con `✅` en HEX y en linear-gradient: admiten color HEX (`#RRGGBB`) o una función CSS `linear-gradient(...)`.
+- Campos con `✅` en HEX y `❌` en linear-gradient: admiten únicamente color HEX.
+
+| Campo                 | HEX | linear-gradient |
+| --------------------- | :-: | :-------------: |
+| `bg_titulo_div`       | ✅  |       ✅        |
+| `bg_progreso`         | ✅  |       ✅        |
+| `bg_rechazado`        | ✅  |       ✅        |
+| `bg_aprobado`         | ✅  |       ✅        |
+| `bg_titulo_tabla`     | ✅  |       ✅        |
+| `bg_botones`          | ✅  |       ✅        |
+| `bg_gradiente`        | ✅  |       ✅        |
+| `bg_informe`          | ✅  |       ❌        |
+| `fg_titulo_div`       | ✅  |       ❌        |
+| `bg_div_seccion`      | ✅  |       ❌        |
+| `fg_subtitulo_div`    | ✅  |       ❌        |
+| `fg_vineta`           | ✅  |       ❌        |
+| `fg_texto`            | ✅  |       ❌        |
+| `fg_progreso`         | ✅  |       ❌        |
+| `fg_rechazado`        | ✅  |       ❌        |
+| `fg_aprobado`         | ✅  |       ❌        |
+| `fg_pie_figura`       | ✅  |       ❌        |
+| `fg_titulo_tabla`     | ✅  |       ❌        |
+| `bordes_titulo_tabla` | ✅  |       ❌        |
+| `bordes_tabla`        | ✅  |       ❌        |
+| `fg_botones`          | ✅  |       ❌        |
+| `bordes_botones`      | ✅  |       ❌        |
+| `fg_pie_pagina`       | ✅  |       ❌        |
+
+Ejemplo de `linear-gradient`:
+
+```css
+linear-gradient(45deg, #131316, #52525B, #2B2B30)
+```
+
 ## Configurar informe
 
 Al posicionar el cursor sobre el botón "Configurar informe" se resalta.

@@ -92,6 +92,7 @@
     - [Guardar](Generar-informe#guardar)
     - [Abrir en el navegador](Generar-informe#abrir-en-el-navegador)
     - [Copiar en portapapeles](Generar-informe#copiar-en-portapapeles)
+    - [Configuraciones de informes](Generar-informe#configuraciones-de-informes)
     - [Configurar informe](Generar-informe#configurar-informe)
       - [Nuevo archivo](Generar-informe#nuevo-archivo)
       - [Guardar](Generar-informe#guardar-1)
